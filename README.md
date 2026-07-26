@@ -1,4 +1,6 @@
 # Orrible
+<img width="256" height="256" alt="707E3EC8-4EC0-476C-B64D-B59FE0BA1CA8" src="https://github.com/user-attachments/assets/bcecd5bc-93de-4202-bf99-4888f798dac0" />
+
 So, here we are. I've been able to mod Sonic Adventure DX via Steam, as well as the Mario 64 decomp PRE-CoOp DX.
 I figured.. if there was a game I would start off with for decompiling, why not start with one of my all-time favorites?
 
